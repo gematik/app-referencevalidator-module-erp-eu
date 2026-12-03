@@ -18,15 +18,15 @@
     <description>ERP EU Validation Module</description>
 
     <scm>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-erp-eu</url>
-        <connection>scm:git:git://github.com/gematik/app-referencevalidator-valmodule-erp-eu.git</connection>
-        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-valmodule-erp-eu.git
+        <url>https://github.com/gematik/app-referencevalidator-module-erp-eu</url>
+        <connection>scm:git:git://github.com/gematik/app-referencevalidator-module-erp-eu.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-module-erp-eu.git
         </developerConnection>
     </scm>
 
     <issueManagement>
         <system>GitHub</system>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-erp-eu/issues</url>
+        <url>https://github.com/gematik/app-referencevalidator-module-erp-eu/issues</url>
     </issueManagement>
 
     <organization>
